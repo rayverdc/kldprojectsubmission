@@ -60,7 +60,7 @@
                 <!--LAGUIDAO--> 
                 <div class="dev-card">
                     <div class="dev-img">
-                        <img src="img/johnuelle.png" alt="Laguidao, Johnuelle">
+                        <img src="img/johnuelle.png" alt="Laguidao, ">
                     </div>
                     <div class="dev-name dev-info">
                         <h2>Laguidao, Johnuelle</h2>
