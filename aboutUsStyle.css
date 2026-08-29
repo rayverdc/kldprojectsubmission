@@ -1,0 +1,322 @@
+:root {
+    --kld-dark-green: #02401C;
+    --kld-green: #06703F;
+    --kld-light-green: #0D8F53;
+    --text-orange: #E0A96D;
+    --text-dark: #333333;
+    --text-muted: #555555;
+    --drop-shadow-300: 0px 4px 4px -1px rgba(12, 12, 13, 0.05), 0px 4px 4px -1px rgba(12, 12, 13, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* BACKGROUND IMAGE EXTENDING DOWN PAGE */
+body, .page-bg {
+    background: url('img/section-2-background.png') no-repeat center top / cover fixed;
+    color: var(--text-dark);
+}
+
+/* NAVIGATION (EXACT 1:1 MATCH TO INDEX.PHP) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 6%;
+    background-color: rgba(255, 255, 255, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.nav-logo img {
+    height: 48px;
+    width: auto;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-left: auto;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1A202C;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: color 0.15s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--kld-light-green);
+}
+
+/* DEVELOPER SECTION */
+.developer-section {
+    padding: 50px 10% 80px;
+}
+
+.team-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end; /* Align paragraph vertically to the bottom of the title */
+    margin-bottom: 50px;
+}
+
+.title-green {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: var(--kld-light-green);
+    line-height: 1.15;
+}
+
+.header-desc {
+    max-width: 460px;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    text-align: justify;
+    margin-left: auto;
+    margin-right: 20px; /* Creates the small gap on the right */
+}
+
+/* DEV CARDS */
+.dev-list {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.dev-card {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    /* Base green shadow */
+    box-shadow: 0 12px 30px -5px rgba(6, 112, 63, 0.25), 0 4px 12px rgba(2, 64, 28, 0.15);
+    /* Smooth hover transition */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.dev-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 36px -4px rgba(6, 112, 63, 0.35), 0 8px 16px rgba(2, 64, 28, 0.2);
+}
+
+.dev-img {
+    width: 170px;
+    height: 200px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #EAEAEA;
+}
+
+.dev-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.dev-info {
+    flex-grow: 1;
+    position: relative;
+}
+
+.dev-info h2 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--kld-dark-green);
+}
+
+.dev-info h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--kld-light-green);
+    margin-top: 2px;
+    margin-bottom: 12px;
+}
+
+.dev-info p {
+    font-size: 0.88rem;
+    color: var(--text-muted); /* Changed from green to gray */
+    line-height: 1.5;
+    max-width: 80%;
+    margin-bottom: 20px;
+}
+
+/* SOCIAL ICONS */
+.socials-icon {
+    position: absolute;
+    bottom: 0;
+    right: 10px;
+    display: flex;
+    gap: 12px;
+}
+
+.socials-icon .icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+}
+
+.socials-icon a:hover .icon {
+    transform: scale(1.1);
+}
+
+/* SYSTEM INFO SECTION (OPTION 2: NO GAP ABOVE FOOTER) */
+.system-info {
+    background-color: var(--kld-dark-green);
+    color: #FFFFFF;
+    padding: 80px 8% 120px 8%; /* Extended bottom padding fills the gap with dark green */
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 60px;
+    margin-bottom: 0; /* Cleared margin to attach directly to footer */
+}
+
+.info-col, 
+.info-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.circle-icon {
+    width: 100px;
+    height: 100px;
+    background-color: #022B13;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.circle-icon img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.system-info h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    line-height: 1.2;
+}
+
+.purpose-paragraph {
+    max-width: 440px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.purpose-paragraph p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    opacity: 0.9;
+}
+
+.vertical-divider {
+    width: 1px;
+    background-color: rgba(255, 255, 255, 0.2);
+    align-self: stretch;
+    margin: 0 40px;
+}
+
+/* TECH STACK GRID */
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    width: 100%;
+    max-width: 440px;
+}
+
+.tech-card {
+    background-color: #EAFFEF;
+    border-radius: 12px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+}
+
+.tech-card img {
+    max-width: 80%;
+    max-height: 80%;
+    object-fit: contain;
+}
+
+/* TWO-TONE FOOTER STYLES */
+.footer-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 0; /* Attached directly to the system-info section */
+}
+
+.footer-top {
+    background-color: #0D8F53;
+    padding: 35px 8%;
+    display: flex;
+    align-items: center;
+}
+
+.footer-seal {
+    height: 120px;
+    width: auto;
+    object-fit: contain;
+}
+
+.footer-bottom {
+    background-color: #022B13;
+    height: 70px;
+    width: 100%;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 900px) {
+    .team-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .dev-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .dev-info p {
+        max-width: 100%;
+    }
+    .socials-icon {
+        position: static;
+        justify-content: center;
+        margin-top: 15px;
+    }
+    .system-info {
+        flex-direction: column;
+        gap: 60px;
+    }
+    .vertical-divider {
+        display: none;
+    }
+}

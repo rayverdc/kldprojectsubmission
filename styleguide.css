@@ -1,0 +1,5 @@
+:root {
+  --drop-shadow-300:
+    0px 4px 4px -1px rgba(12, 12, 13, 0.05),
+    0px 4px 4px -1px rgba(12, 12, 13, 0.1);
+}
